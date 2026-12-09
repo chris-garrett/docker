@@ -107,10 +107,10 @@ ii  libbpf1:amd64                  1:1.5.0-3                         amd64      
 ii  libbrotli1:amd64               1.1.0-2+deb13u1                   amd64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:amd64                  0.12.2-2                          amd64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:amd64               1.0.8-6                           amd64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                       2.41-12+deb13u5                   amd64        GNU C Library: Binaries
-ii  libc-dev-bin                   2.41-12+deb13u5                   amd64        GNU C Library: Development binaries
-ii  libc6:amd64                    2.41-12+deb13u5                   amd64        GNU C Library: Shared libraries
-ii  libc6-dev:amd64                2.41-12+deb13u5                   amd64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                       2.41-12+deb13u6                   amd64        GNU C Library: Binaries
+ii  libc-dev-bin                   2.41-12+deb13u6                   amd64        GNU C Library: Development binaries
+ii  libc6:amd64                    2.41-12+deb13u6                   amd64        GNU C Library: Shared libraries
+ii  libc6-dev:amd64                2.41-12+deb13u6                   amd64        GNU C Library: Development Libraries and Header Files
 ii  libcap-ng0:amd64               0.8.5-4+b1                        amd64        alternate POSIX capabilities library
 ii  libcap2:amd64                  1:2.75-10+deb13u1+b3              amd64        POSIX 1003.1e capabilities (library)
 ii  libcap2-bin                    1:2.75-10+deb13u1+b3              amd64        POSIX 1003.1e capabilities (utilities)
