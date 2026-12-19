@@ -94,9 +94,9 @@ Kitchen sink developer images. These are intended for use with docker compose.
 - Dockerize: **0.16.0**
 - Keycloak: **26.7.5**
 
-### Java 26.15.0
+### Java 26.16.0
 
-`docker pull ghcr.io/chris-garrett/java:26.15.0`
+`docker pull ghcr.io/chris-garrett/java:26.16.0`
 
 - Act_runner: **5.4.1**
 - Actions_runner: **2.338.2**
